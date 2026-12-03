@@ -7,9 +7,12 @@
   <a href="https://github.com/kiran10299/OpenATE-Engine"><img src="https://img.shields.io/badge/Architecture-HAL%20%7C%20Multi--Vendor-38bdf8?style=for-the-badge" alt="HAL Architecture" /></a>
   <a href="https://www.iso.org"><img src="https://img.shields.io/badge/Protocol-SCPI%20%7C%20VISA-a855f7?style=for-the-badge" alt="SCPI VISA" /></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://kiran10299.github.io/openate.html"><img src="https://img.shields.io/badge/Live%20Browser%20Lab-Try%20Online-38bdf8?style=for-the-badge" alt="Live Browser Lab" /></a>
 </p>
 
 An open-source, production-grade **Automated Test Equipment (ATE) Execution Framework** designed for multi-channel test benches, high-speed qualification sequences, hardware abstraction, and automated compliance reporting.
+
+> **Interactive Browser Edition:** Run the 8-step PDU DC-DC qualification sequence, inject hardware Lab Gremlins, and export CSV/HTML reports live in your browser at **[kiran10299.github.io/openate.html](https://kiran10299.github.io/openate.html)**.
 
 ---
 

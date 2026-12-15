@@ -8,11 +8,13 @@
   <a href="https://www.iso.org"><img src="https://img.shields.io/badge/Protocol-SCPI%20%7C%20VISA-a855f7?style=for-the-badge" alt="SCPI VISA" /></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License" /></a>
   <a href="https://kiran10299.github.io/openate.html"><img src="https://img.shields.io/badge/Live%20Browser%20Lab-Try%20Online-38bdf8?style=for-the-badge" alt="Live Browser Lab" /></a>
+  <a href="https://kiran10299.github.io/labs.html"><img src="https://img.shields.io/badge/Interactive%20Suite-14%20Browser%20Labs-818cf8?style=for-the-badge" alt="14 Browser Labs" /></a>
+  <a href="https://kiran10299.github.io/resume.html"><img src="https://img.shields.io/badge/Portfolio%20%26%20Resume-Kiran%20Shivakumar-10b981?style=for-the-badge" alt="Resume" /></a>
 </p>
 
 An open-source, production-grade **Automated Test Equipment (ATE) Execution Framework** designed for multi-channel test benches, high-speed qualification sequences, hardware abstraction, and automated compliance reporting.
 
-> **Interactive Browser Edition:** Run the 8-step PDU DC-DC qualification sequence, inject hardware Lab Gremlins, and export CSV/HTML reports live in your browser at **[kiran10299.github.io/openate.html](https://kiran10299.github.io/openate.html)**.
+> **Interactive Browser Edition:** Run the 8-step PDU DC-DC qualification sequence, inject hardware Lab Gremlins, inspect SCPI HAL packet logs, and export CSV/HTML compliance reports directly in Chrome at **[kiran10299.github.io/openate.html](https://kiran10299.github.io/openate.html)** — or explore the **[14-Lab Engineering Hub](https://kiran10299.github.io/labs.html)** & **[Executive Portfolio](https://kiran10299.github.io/)**.
 
 ---
 
@@ -141,31 +143,13 @@ OpenATE-Engine/
 
 ---
 
-## 📊 Sample Test Sequence Execution
+## 🧠 Architecture Design Notes (LabVIEW / TestStand → Python ATE)
 
-```text
-===========================================================================
-OpenATE Test Executive | Senior Test Engineering Framework
-Sequence : PDU_DC_DC_Converter_Full_Qualification
-UUT S/N  : UUT-PDU-2026-9904
-===========================================================================
-
-STATUS   | STEP NAME                              | MEASURED     | LIMITS
----------------------------------------------------------------------------
-[PASS]   | Ground_Bonding_Resistance              | 0.1799 Ohm   | >= 0.0 and <= 0.5 Ohm
-[PASS]   | Input_Rail_Voltage_Setup               | 11.9371 V    | >= 11.8 and <= 12.2 V
-[PASS]   | Standby_Quiescent_Current              | 19.1000 mA   | >= 5.0 and <= 35.0 mA
-[PASS]   | Regulated_5V_Logic_Rail                | 5.0206 V     | >= 4.9 and <= 5.1 V
-[PASS]   | Regulated_3.3V_MCU_Rail                | 3.3083 V     | >= 3.25 and <= 3.35 V
-[PASS]   | 5V_Rail_Ripple_Noise_Vpp               | 37.5194 mV   | >= 0.0 and <= 60.0 mV
-[PASS]   | Switching_Frequency_PWM                | 500.2702 kHz | >= 485.0 and <= 515.0 kHz
-[PASS]   | Power_Conversion_Efficiency            | 90.6715 %    | >= 85.0 and <= 98.0 %
----------------------------------------------------------------------------
-
-FINAL VERDICT : PASSED
-Total Steps   : 8 (Passed: 8, Failed: 0, Errors: 0)
-Execution Time: 0.288 seconds
-```
+| Production ATE Pattern | OpenATE Implementation | Industrial Aerospace / Power Equivalent |
+| :--- | :--- | :--- |
+| **Instrument HAL** | Abstract `BaseDMM`, `BasePowerSupply`, `BaseOscilloscope` + `InstrumentFactory` | NI IVI / Plug-and-Play VISA drivers for Keysight / R&S benches |
+| **Sequence State Machine** | `TestExecutor` with `GELE` / `LE` / `GT` limit evaluators & teardown hooks | NI TestStand Process Model / Queued State Machine (QSM) |
+| **Audit & Traceability** | Indexed SQLite (`open_ate_results.db`) + standalone HTML & CSV certificates | Compliance sign-off packets for RF QSM & PDU qualification |
 
 ---
 
@@ -174,5 +158,7 @@ Execution Time: 0.288 seconds
 **Kiran Shivakumar**  
 *Application Engineer | LabVIEW, Test & Measurement & Robotics*  
 * 🌐 **Portfolio Website:** [kiran10299.github.io](https://kiran10299.github.io)  
+* 🧪 **14 Interactive Engineering Labs:** [kiran10299.github.io/labs.html](https://kiran10299.github.io/labs.html)  
+* 📄 **2-Page Print-Ready Resume:** [kiran10299.github.io/resume.html](https://kiran10299.github.io/resume.html)  
 * 💼 **LinkedIn:** [linkedin.com/in/kiranshivakumar](https://www.linkedin.com/in/kiranshivakumar)  
 * 🐙 **GitHub:** [@kiran10299](https://github.com/kiran10299)

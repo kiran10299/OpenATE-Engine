@@ -15,7 +15,7 @@
 An open-source, production-grade **Automated Test Equipment (ATE) Execution Framework** designed for multi-channel test benches, high-speed qualification sequences, hardware abstraction, and automated compliance reporting.
 
 > **Interactive Browser Edition:** Run the 8-step PDU DC-DC qualification sequence, inject hardware Lab Gremlins, inspect SCPI HAL packet logs, and export A4/CSV/HTML compliance reports directly in Chrome at **[kiran10299.github.io/openate.html](https://kiran10299.github.io/openate.html)**.  
-> **Related Case Study & Tools:** [Designing a Mixed-Vendor ATE HAL](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html) · [19-Inch ATE Rack Tour](https://kiran10299.github.io/rack-tour.html) · [Recruiter JD Proof Matcher](https://kiran10299.github.io/?fit=1)
+> **Related Case Study & Tools:** [Designing a Mixed-Vendor ATE HAL](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html) · [3-Bay HIL & WebSerial Teardown](https://kiran10299.github.io/blog-3d-hil-ate-voice-bus.html) · [3-Bay HIL Rack](https://kiran10299.github.io/hil-rack.html) · [19-Inch ATE Rack Tour](https://kiran10299.github.io/rack-tour.html) · [Recruiter JD Match & Architecture Defense](https://kiran10299.github.io/#recruiterStudio)
 
 ---
 

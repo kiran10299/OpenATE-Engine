@@ -7,15 +7,15 @@
   <a href="https://github.com/kiran10299/OpenATE-Engine"><img src="https://img.shields.io/badge/Architecture-HAL%20%7C%20Multi--Vendor-38bdf8?style=for-the-badge" alt="HAL Architecture" /></a>
   <a href="https://www.iso.org"><img src="https://img.shields.io/badge/Protocol-SCPI%20%7C%20VISA-a855f7?style=for-the-badge" alt="SCPI VISA" /></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License" /></a>
-  <a href="https://kiran10299.github.io/openate.html"><img src="https://img.shields.io/badge/Live%20Browser%20Lab-Try%20Online-38bdf8?style=for-the-badge" alt="Live Browser Lab" /></a>
-  <a href="https://kiran10299.github.io/labs.html"><img src="https://img.shields.io/badge/Interactive%20Suite-14%20Browser%20Labs-818cf8?style=for-the-badge" alt="14 Browser Labs" /></a>
-  <a href="https://kiran10299.github.io/resume.html"><img src="https://img.shields.io/badge/Portfolio%20%26%20Resume-Kiran%20Shivakumar-10b981?style=for-the-badge" alt="Resume" /></a>
+  <a href="https://kiranshivakumar.com/openate.html"><img src="https://img.shields.io/badge/Live%20Browser%20Lab-Try%20Online-38bdf8?style=for-the-badge" alt="Live Browser Lab" /></a>
+  <a href="https://kiranshivakumar.com/labs.html"><img src="https://img.shields.io/badge/Interactive%20Suite-32%20Browser%20%26%20Arcade%20Labs-818cf8?style=for-the-badge" alt="32 Browser & Arcade Labs" /></a>
+  <a href="https://kiranshivakumar.com/resume.html"><img src="https://img.shields.io/badge/Portfolio%20%26%20Resume-Kiran%20Shivakumar-10b981?style=for-the-badge" alt="Resume" /></a>
 </p>
 
 An open-source, production-grade **Automated Test Equipment (ATE) Execution Framework** designed for multi-channel test benches, high-speed qualification sequences, hardware abstraction, and automated compliance reporting.
 
-> **Interactive Browser Edition:** Run the 8-step PDU DC-DC qualification sequence, inject hardware Lab Gremlins, inspect SCPI HAL packet logs, and export A4/CSV/HTML compliance reports directly in Chrome at **[kiran10299.github.io/openate.html](https://kiran10299.github.io/openate.html)**.  
-> **Related Case Study & Tools:** [Designing a Mixed-Vendor ATE HAL](https://kiran10299.github.io/blog-hal-mixed-vendor-ate.html) · [3-Bay HIL & WebSerial Teardown](https://kiran10299.github.io/blog-3d-hil-ate-voice-bus.html) · [3-Bay HIL Rack](https://kiran10299.github.io/hil-rack.html) · [19-Inch ATE Rack Tour](https://kiran10299.github.io/rack-tour.html) · [Recruiter JD Match & Architecture Defense](https://kiran10299.github.io/#recruiterStudio)
+> **Interactive Browser Edition:** Run the 8-step PDU DC-DC qualification sequence, inject hardware Lab Gremlins, inspect SCPI HAL packet logs, and export A4/CSV/HTML compliance reports directly in Chrome at **[kiran10299.github.io/openate.html](https://kiranshivakumar.com/openate.html)**.  
+> **Related Case Study & Tools:** [Designing a Mixed-Vendor ATE HAL](https://kiranshivakumar.com/blog-hal-mixed-vendor-ate.html) · [3-Bay HIL & WebSerial Teardown](https://kiranshivakumar.com/blog-3d-hil-ate-voice-bus.html) · [3-Bay HIL Rack](https://kiranshivakumar.com/hil-rack.html) · [19-Inch ATE Rack Tour](https://kiranshivakumar.com/rack-tour.html) · [Recruiter JD Match & Architecture Defense](https://kiranshivakumar.com/#recruiterStudio)
 
 ---
 
@@ -158,8 +158,8 @@ OpenATE-Engine/
 
 **Kiran Shivakumar**  
 *Application Engineer | LabVIEW, Test & Measurement & Robotics*  
-* 🌐 **Portfolio Website:** [kiran10299.github.io](https://kiran10299.github.io)  
-* 🧪 **14 Interactive Engineering Labs:** [kiran10299.github.io/labs.html](https://kiran10299.github.io/labs.html)  
-* 📄 **2-Page Print-Ready Resume:** [kiran10299.github.io/resume.html](https://kiran10299.github.io/resume.html)  
+* 🌐 **Portfolio Website:** [kiran10299.github.io](https://kiranshivakumar.com)  
+* 🧪 **14 Interactive Engineering Labs:** [kiran10299.github.io/labs.html](https://kiranshivakumar.com/labs.html)  
+* 📄 **2-Page Print-Ready Resume:** [kiran10299.github.io/resume.html](https://kiranshivakumar.com/resume.html)  
 * 💼 **LinkedIn:** [linkedin.com/in/kiranshivakumar](https://www.linkedin.com/in/kiranshivakumar)  
 * 🐙 **GitHub:** [@kiran10299](https://github.com/kiran10299)
